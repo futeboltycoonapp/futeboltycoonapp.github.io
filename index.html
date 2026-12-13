@@ -133,6 +133,10 @@ h2 .g{color:var(--neon)} h2 .b{color:var(--blue)}
   border-radius:50%;background:rgba(92,255,26,.15);border:1px solid #356b1e;color:var(--neon);
   font-weight:950;display:flex;align-items:center;justify-content:center}
 .specs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.mini-tutorial{max-width:600px;margin:24px auto 0;text-align:left;background:rgba(4,20,10,.28);border:1px solid #2c4a2a;border-radius:16px;padding:18px}
+.mini-tutorial h3{margin:0 0 4px;font-size:1.12rem}
+.mini-tutorial .steps{margin-top:10px}
+.mini-tutorial .resumo{margin:14px 0 0;color:var(--gold);font-weight:900;text-align:center}
 
 /* faq */
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
@@ -285,6 +289,18 @@ footer img{width:64px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 12px;borde
       <span class="badge">🔒 Zero permissões</span>
       <span class="badge">📴 Funciona offline</span>
       <span class="badge">🆓 Grátis</span>
+    </div>
+    <div class="mini-tutorial">
+      <h3>Baixou e abriu uma pasta estranha? Mini tutorial</h3>
+      <ol class="steps">
+        <li>Apareceu pasta <b>assets</b>, <b>META-INF</b>, <b>classes.dex</b>? Não extraia nada — isso é o APK aberto como se fosse ZIP. Volte pra pasta <b>Download</b>.</li>
+        <li>Toque no arquivo <b>FutebolTycoon.apk</b>.</li>
+        <li>Se abrir por dentro de novo, segure o dedo no arquivo e escolha <b>Abrir com → Instalador de pacotes</b>.</li>
+        <li>Se o instalador não aparecer, confira se o nome termina em <b>.apk</b>; se virou .zip ou outro final, renomeie de volta pra <b>.apk</b>.</li>
+        <li>Se o Android barrar, vá em <b>Configurações → Aplicativos → ZArchiver</b> (ou Chrome) <b>→ Instalar aplicativos desconhecidos</b> e permita.</li>
+        <li>Toque em <b>Instalar/Atualizar</b> — instala por cima e mantém seu save.</li>
+      </ol>
+      <p class="resumo">Resumo: APK se instala, não se extrai.</p>
     </div>
   </div>
 </section>
