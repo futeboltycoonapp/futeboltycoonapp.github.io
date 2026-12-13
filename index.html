@@ -137,6 +137,10 @@ h2 .g{color:var(--neon)} h2 .b{color:var(--blue)}
 .mini-tutorial h3{margin:0 0 4px;font-size:1.12rem}
 .mini-tutorial .steps{margin-top:10px}
 .mini-tutorial .resumo{margin:14px 0 0;color:var(--gold);font-weight:900;text-align:center}
+.video-tutorial{margin:16px auto 0;text-align:center}
+.video-tutorial video{display:block;width:min(300px,100%);margin:12px auto 0;border-radius:16px;border:1px solid #2c4a2a;background:#04140a}
+.btn-video{display:inline-block;cursor:pointer;border:1px solid #356b1e;background:rgba(92,255,26,.14);color:#a8ff7a;font-weight:900;font-size:1rem;padding:13px 22px;border-radius:999px}
+.btn-video:active{transform:scale(.98)}
 
 /* faq */
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
@@ -301,6 +305,10 @@ footer img{width:64px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 12px;borde
         <li>Toque em <b>Instalar/Atualizar</b> — instala por cima e mantém seu save.</li>
       </ol>
       <p class="resumo">Resumo: APK se instala, não se extrai.</p>
+      <div class="video-tutorial">
+        <button class="btn-video" type="button" onclick="carregarVideoTutorial(this)">▶ Ver mini vídeo (10 segundos)</button>
+        <div id="video-tutorial-box"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -339,6 +347,23 @@ footer img{width:64px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 12px;borde
   <p class="aviso">O desenvolvedor e a Muse IA não têm licença da FIFA PRO. Use por sua conta e risco.</p>
 </footer>
 
+<script>
+function carregarVideoTutorial(btn){
+  btn.disabled=true;btn.textContent='Carregando vídeo…';
+  var s=document.createElement('script');s.src='tutorial-video.js';
+  s.onload=function(){
+    try{
+      var bin=atob(window.TUTORIAL_VIDEO_BASE64),bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      var url=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+      document.getElementById('video-tutorial-box').innerHTML='<video controls playsinline preload="metadata" src="'+url+'"></video>';
+      btn.remove();
+    }catch(e){btn.disabled=false;btn.textContent='▶ Ver mini vídeo (10 segundos)';}
+  };
+  s.onerror=function(){btn.disabled=false;btn.textContent='▶ Ver mini vídeo (10 segundos)';};
+  document.head.appendChild(s);
+}
+</script>
 <script src="apk-data.js"></script>
 </body>
 </html>
