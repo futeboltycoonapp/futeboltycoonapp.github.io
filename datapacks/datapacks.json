@@ -1,0 +1,203 @@
+{
+  "versao": 1,
+  "geradoPara": "Futebol Tycoon v4.14",
+  "base": "https://futeboltycoonapp.github.io/datapacks/",
+  "datapacks": [
+    {
+      "arquivo": "brasileirao-elencos-2024.csv",
+      "bytes": 53213,
+      "clubes": 20,
+      "jogadores": 686,
+      "ligas": [
+        "Brasileirão (Brasil)"
+      ],
+      "nome": "Brasileirão — elencos 2024",
+      "descricao": "Elencos reais de 2024 dos 20 clubes da Série A (footballsquads). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "inglaterra-elencos-2023-24.csv",
+      "bytes": 519553,
+      "clubes": 131,
+      "jogadores": 5851,
+      "ligas": [
+        "Inglaterra (elencos 2023/24)"
+      ],
+      "nome": "Inglaterra — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes ingleses (Premier League e divisões). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "espanha-elencos-2023-24.csv",
+      "bytes": 132298,
+      "clubes": 42,
+      "jogadores": 1622,
+      "ligas": [
+        "Espanha (elencos 2023/24)"
+      ],
+      "nome": "Espanha — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes espanhóis (LaLiga e 2ª). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "alemanha-elencos-2023-24.csv",
+      "bytes": 129612,
+      "clubes": 41,
+      "jogadores": 1461,
+      "ligas": [
+        "Alemanha (elencos 2023/24)"
+      ],
+      "nome": "Alemanha — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes alemães (Bundesliga e 2ª). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "italia-elencos-2023-24.csv",
+      "bytes": 139937,
+      "clubes": 40,
+      "jogadores": 1723,
+      "ligas": [
+        "Itália (elencos 2023/24)"
+      ],
+      "nome": "Itália — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes italianos (Serie A e B). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "franca-elencos-2023-24.csv",
+      "bytes": 111042,
+      "clubes": 38,
+      "jogadores": 1367,
+      "ligas": [
+        "França (elencos 2023/24)"
+      ],
+      "nome": "França — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes franceses (Ligue 1 e 2). Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "portugal-elencos-2023-24.csv",
+      "bytes": 51181,
+      "clubes": 18,
+      "jogadores": 614,
+      "ligas": [
+        "Portugal (elencos 2023/24)"
+      ],
+      "nome": "Portugal — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos clubes portugueses. Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "argentina-elencos-2024.csv",
+      "bytes": 86215,
+      "clubes": 29,
+      "jogadores": 951,
+      "ligas": [
+        "Argentina (elencos 2024)"
+      ],
+      "nome": "Argentina — elencos 2024",
+      "descricao": "Elencos 2024 dos clubes argentinos. Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "eua-elencos-2024.csv",
+      "bytes": 83520,
+      "clubes": 30,
+      "jogadores": 904,
+      "ligas": [
+        "Estados Unidos (elencos 2024)"
+      ],
+      "nome": "Estados Unidos (MLS) — elencos 2024",
+      "descricao": "Elencos 2024 dos clubes dos EUA/MLS. Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "austria-elencos-2023-24.csv",
+      "bytes": 34781,
+      "clubes": 12,
+      "jogadores": 389,
+      "ligas": [
+        "Áustria (elencos 2023/24)"
+      ],
+      "nome": "Áustria — elencos 2023/24",
+      "descricao": "Elencos 2023/24 dos 12 clubes da Bundesliga austríaca. Força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "mundo-elencos.csv",
+      "bytes": 2184880,
+      "clubes": 760,
+      "jogadores": 27949,
+      "ligas": [
+        "Alemanha (elencos)",
+        "Argentina (elencos)",
+        "Austrália (elencos)",
+        "Brasil (elencos)",
+        "Bélgica (elencos)",
+        "Chile (elencos)",
+        "China (elencos)",
+        "Colômbia (elencos)",
+        "Croácia (elencos)",
+        "Dinamarca (elencos)",
+        "Escócia (elencos)",
+        "Espanha (elencos)",
+        "Estados Unidos (elencos)",
+        "França (elencos)",
+        "Grécia (elencos)",
+        "Holanda (elencos)",
+        "Hungria (elencos)",
+        "Inglaterra (elencos)",
+        "Irlanda (elencos)",
+        "Itália (elencos)",
+        "Japão (elencos)",
+        "México (elencos)",
+        "Noruega (elencos)",
+        "Polônia (elencos)",
+        "Portugal (elencos)",
+        "Rússia (elencos)",
+        "Suécia (elencos)",
+        "Suíça (elencos)",
+        "Tchéquia (elencos)",
+        "Turquia (elencos)",
+        "Ucrânia (elencos)",
+        "Uruguai (elencos)",
+        "Áustria (elencos)"
+      ],
+      "nome": "Mundo todo — elencos",
+      "descricao": "Todos os países do pacote de elencos (temporada recente de cada um, maioria 2023/24–2024). Arquivo grande; força/overall estimados.",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "champions-clubes-2015-16.csv",
+      "bytes": 5707,
+      "clubes": 78,
+      "jogadores": 0,
+      "ligas": [
+        "Champions League (Europa)"
+      ],
+      "nome": "Champions League — clubes 2015/16",
+      "descricao": "Clubes da Champions 2015/16 (só clubes, sem jogadores; força estimada pelos resultados).",
+      "origem": "desenvolvedor"
+    },
+    {
+      "arquivo": "mundo-ligas-clubes.csv",
+      "bytes": 10552,
+      "clubes": 164,
+      "jogadores": 0,
+      "ligas": [
+        "Brasileirão (Brasil)",
+        "Eredivisie (Holanda)",
+        "Liga MX (México)",
+        "Ligue 1 (França)",
+        "Ligue 2 (França)",
+        "Premiership (Escócia)",
+        "Serie A (Itália)",
+        "Serie B (Itália)",
+        "Superliga (China)"
+      ],
+      "nome": "Mundo — ligas (só clubes)",
+      "descricao": "Clubes de 9 ligas do pacote world (temporadas 2020/2020-21, só clubes, força estimada pelos resultados).",
+      "origem": "desenvolvedor"
+    }
+  ]
+}
