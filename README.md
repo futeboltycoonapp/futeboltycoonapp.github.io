@@ -14,3 +14,7 @@ A cada versão nova do jogo, atualizar JUNTO no repositório do site:
 1. `index.html` — boletim dev novo no topo (versão anterior perde o selo "Versão atual") e botões "Baixar APK vX.Y (NNN KB)".
 2. `apk-data.js` — APK novo embutido em base64 (conferir roundtrip: decodificar e comparar com o APK entregue).
 3. `versao.json` — `versao`, `versionCode`, `nome`, `download` e `atualizadoEm` da versão nova. É esse arquivo que o botão "Verificar atualização" do jogo (aba Clube, só ao tocar) consulta em https://futeboltycoonapp.github.io/versao.json — se ele ficar velho, o jogo não avisa da atualização.
+
+## Painel de atividades (painel.html)
+
+Página de atalhos do Lucas (rotas, versão, links pro GitHub), publicada junto mas **não linkada** no site público e com `noindex`. GitHub Pages é estático, sem login de verdade: o PIN é trava visual guardada só no aparelho (primeira visita cria), não segurança real — por isso o painel não guarda nada sensível. Atividade real (publicações/visitas) é no GitHub logado: Actions e Insights/Traffic do repositório.
