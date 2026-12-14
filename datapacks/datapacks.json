@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "geradoPara": "Futebol Tycoon v4.14",
+  "geradoPara": "Futebol Tycoon v4.21",
   "base": "https://futeboltycoonapp.github.io/datapacks/",
   "datapacks": [
     {
@@ -166,38 +166,7 @@
       "nome": "Mundo todo — elencos",
       "descricao": "Todos os países do pacote de elencos (temporada recente de cada um, maioria 2023/24–2024). Arquivo grande; força/overall estimados.",
       "origem": "desenvolvedor"
-    },
-    {
-      "arquivo": "champions-clubes-2015-16.csv",
-      "bytes": 5707,
-      "clubes": 78,
-      "jogadores": 0,
-      "ligas": [
-        "Champions League (Europa)"
-      ],
-      "nome": "Champions League — clubes 2015/16",
-      "descricao": "Clubes da Champions 2015/16 (só clubes, sem jogadores; força estimada pelos resultados).",
-      "origem": "desenvolvedor"
-    },
-    {
-      "arquivo": "mundo-ligas-clubes.csv",
-      "bytes": 10552,
-      "clubes": 164,
-      "jogadores": 0,
-      "ligas": [
-        "Brasileirão (Brasil)",
-        "Eredivisie (Holanda)",
-        "Liga MX (México)",
-        "Ligue 1 (França)",
-        "Ligue 2 (França)",
-        "Premiership (Escócia)",
-        "Serie A (Itália)",
-        "Serie B (Itália)",
-        "Superliga (China)"
-      ],
-      "nome": "Mundo — ligas (só clubes)",
-      "descricao": "Clubes de 9 ligas do pacote world (temporadas 2020/2020-21, só clubes, força estimada pelos resultados).",
-      "origem": "desenvolvedor"
     }
-  ]
+  ],
+  "creditos": "Arquivos de dados vindos de https://footballcsv.github.io/ (alguns/todos os que o Lucas pegou)."
 }

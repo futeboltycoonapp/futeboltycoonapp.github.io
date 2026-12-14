@@ -15,6 +15,11 @@ A cada versão nova do jogo, atualizar JUNTO no repositório do site:
 2. `apk-data.js` — APK novo embutido em base64 (conferir roundtrip: decodificar e comparar com o APK entregue).
 3. `painel.html` — versão/versionCode/nome, último boletim e rotas (continua não linkado, `noindex`, PIN só visual).
 4. `versao.json` — `versao`, `versionCode`, `nome`, `download` e `atualizadoEm` da versão nova. É esse arquivo que o botão "Verificar atualização" do jogo (aba Clube, só ao tocar) consulta em https://futeboltycoonapp.github.io/versao.json — se ele ficar velho, o jogo não avisa da atualização.
+5. **Jogo e site sempre iguais (regra do Lucas, v4.21):** antes de entregar/publicar, rodar `python3 conferir-versao.py` nesta pasta — ele compara VERSION/VERSION_CODE do jogo, `versao.json`, botões/boletim do `index.html`, `painel.html`, roundtrip do `apk-data.js` contra o APK entregue e `datapacks.json` contra a gaveta do jogo. Se divergir, não entregar.
+
+## Créditos dos dados
+
+Os arquivos de datapacks que o Lucas pegou (alguns ou todos) vieram de https://footballcsv.github.io/ — crédito no boletim, na seção Datapacks do site e na gaveta do jogo.
 
 ## Datapacks (datapacks/)
 

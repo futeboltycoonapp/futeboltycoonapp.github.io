@@ -50,17 +50,17 @@
   <div id="conteudo">
     <h2>📦 Versão publicada</h2>
     <div class="card">
-      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.20</b></div>
-      <div class="rota"><span>versionCode</span><b id="v-code">26</b></div>
+      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.21</b></div>
+      <div class="rota"><span>versionCode</span><b id="v-code">28</b></div>
       <div class="rota"><span>Nome da versão</span><b id="v-nome">Pasta do Jogo</b></div>
       <div class="rota"><span>Atualizado em</span><b id="v-data">2026-12-14</b></div>
-      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.20 (14/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
+      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.21 (14/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
       <p style="margin:10px 0 0"><button class="btn" id="btn-conferir" type="button">🔄 Conferir versao.json ao vivo</button></p>
     </div>
 
     <h2>📰 Último boletim</h2>
     <div class="card">
-      <p style="margin:0"><b>v4.20 — Datapack de Verdade</b> · 14/dez/2026<br>
+      <p style="margin:0"><b>v4.21 — Ninguém Ignorado</b> · 14/dez/2026<br>
       <span class="mut">Pasta do jogo: o jogador cria uma subpasta no aparelho (ex.: Download/Futebol Tycoon), aponta o jogo pra ela uma vez (permissão lembrada) e o jogo lista datapacks e escudos de lá pra aplicar um por um ou todos, com prévia e backup. Botão Procurar de novo relê sem escolher outra vez. Offline, nada executável, save protegido.</span></p>
     </div>
 
@@ -169,7 +169,7 @@
       document.getElementById('v-nome').textContent=j.nome;
       document.getElementById('v-data').textContent=j.atualizadoEm;
       fonte.textContent='Conferido ao vivo no versao.json agora há pouco. ✔';
-    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.20.'; });
+    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.21.'; });
   });
 
   preparar();
