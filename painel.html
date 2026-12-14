@@ -50,24 +50,26 @@
   <div id="conteudo">
     <h2>📦 Versão publicada</h2>
     <div class="card">
-      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.15</b></div>
-      <div class="rota"><span>versionCode</span><b id="v-code">22</b></div>
-      <div class="rota"><span>Nome da versão</span><b id="v-nome">Estádio, Salário &amp; Vida Pessoal</b></div>
+      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.17</b></div>
+      <div class="rota"><span>versionCode</span><b id="v-code">24</b></div>
+      <div class="rota"><span>Nome da versão</span><b id="v-nome">Negociação &amp; Recompra</b></div>
       <div class="rota"><span>Atualizado em</span><b id="v-data">2026-12-14</b></div>
-      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.15 (14/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
+      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.17 (14/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
       <p style="margin:10px 0 0"><button class="btn" id="btn-conferir" type="button">🔄 Conferir versao.json ao vivo</button></p>
     </div>
 
     <h2>📰 Último boletim</h2>
     <div class="card">
-      <p style="margin:0"><b>v4.15 — Estádio, Salário &amp; Vida Pessoal</b> · 14/dez/2026<br>
-      <span class="mut">Estádio em 4 visões (obra lenta parcelada ou imediata +40%), salário do treinador desde R$ 1.518/rodada com reajustes e teto, vida pessoal com carteira separada e travas anti-abuso. Antes, v4.14: gaveta 📦 Datapacks (desenvolvedor + comunidade), save automático corrigido e X pra parar o pulo de temporada.</span></p>
+      <p style="margin:0"><b>v4.17 — Negociação &amp; Recompra</b> · 14/dez/2026<br>
+      <span class="mut">Negociação com clubes (olheiro rival também erra, proposta ~50% com 3 chances, clube puto e confiança reconquistável), recompra em até 1 ano com percentual oculto até 15% e estimativa de lucro/prejuízo em reais conforme confiança (depois de 1 ano o jogador fica salgado), comissão automática comprando lendas sem pausar, resumo da temporada com X normal e reportar bug crítico/leve (2 envios/7 dias). Antes, v4.16: atributos detalhados, olheiro com faixa de potencial/confiança e ação Estudar (bagre ou super azarão), valor de mercado dinâmico com tendência e motivo, tela de olheiros no Mercado e comissão usando relatórios.</span></p>
     </div>
 
     <h2>🧭 Rotas do site</h2>
     <div class="card">
       <div class="rota"><span>Página inicial (download + boletins)</span><code>/</code></div>
       <div class="rota"><span>Seção Datapacks da página</span><code>/#datapacks</code></div>
+      <div class="rota"><span>Seção Reportar bug da página</span><code>/#reportar-bug</code></div>
+      <div class="rota"><span>Bugs reportados (GitHub Issues)</span><code>github.com/futeboltycoonapp/futeboltycoonapp.github.io/issues</code></div>
       <div class="rota"><span>Versão que o jogo consulta</span><code>/versao.json</code></div>
       <div class="rota"><span>Datapacks do desenvolvedor (CSVs)</span><code>/datapacks/</code></div>
       <div class="rota"><span>Manifesto que o jogo consulta</span><code>/datapacks/datapacks.json</code></div>
@@ -83,6 +85,7 @@
         <a class="btn" href="https://futeboltycoonapp.github.io/versao.json">📄 versao.json</a>
         <a class="btn" href="https://futeboltycoonapp.github.io/datapacks/datapacks.json">📦 datapacks.json</a>
         <a class="btn" href="https://github.com/futeboltycoonapp/futeboltycoonapp.github.io">🐙 Repositório no GitHub</a>
+        <a class="btn" href="https://github.com/futeboltycoonapp/futeboltycoonapp.github.io/issues">🐛 Issues (bugs)</a>
         <a class="btn" href="https://github.com/futeboltycoonapp/futeboltycoonapp.github.io/actions">▶️ Actions (publicações)</a>
         <a class="btn" href="https://github.com/futeboltycoonapp/futeboltycoonapp.github.io/graphs/traffic">📈 Traffic (visitas)</a>
       </p>
@@ -166,7 +169,7 @@
       document.getElementById('v-nome').textContent=j.nome;
       document.getElementById('v-data').textContent=j.atualizadoEm;
       fonte.textContent='Conferido ao vivo no versao.json agora há pouco. ✔';
-    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.15.'; });
+    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.17.'; });
   });
 
   preparar();
