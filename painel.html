@@ -50,18 +50,18 @@
   <div id="conteudo">
     <h2>📦 Versão publicada</h2>
     <div class="card">
-      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.22</b></div>
-      <div class="rota"><span>versionCode</span><b id="v-code">29</b></div>
-      <div class="rota"><span>Nome da versão</span><b id="v-nome">Browser de Escudos &amp; Internet de Verdade</b></div>
-      <div class="rota"><span>Atualizado em</span><b id="v-data">2026-12-14</b></div>
-      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.22 (14/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
+      <div class="rota"><span>Versão atual</span><b id="v-versao">v4.23</b></div>
+      <div class="rota"><span>versionCode</span><b id="v-code">30</b></div>
+      <div class="rota"><span>Nome da versão</span><b id="v-nome">Partida Sem Timer Vazando</b></div>
+      <div class="rota"><span>Atualizado em</span><b id="v-data">2026-12-16</b></div>
+      <p class="mut" id="v-fonte" style="margin:10px 0 0">Valores do boletim v4.23 (16/dez/2026). Tocando no botão abaixo, o painel confere o <code>versao.json</code> ao vivo.</p>
       <p style="margin:10px 0 0"><button class="btn" id="btn-conferir" type="button">🔄 Conferir versao.json ao vivo</button></p>
     </div>
 
     <h2>📰 Último boletim</h2>
     <div class="card">
-      <p style="margin:0"><b>v4.22 — Browser de Escudos &amp; Internet de Verdade</b> · 14/dez/2026<br>
-      <span class="mut">Browser de escudos dentro do jogo (SeekLogo pelo nome do clube, usar logo da página com prévia e backup), busca automática de logos um clube/liga toda, e internet conferida de verdade ao tocar — nada de offline com Wi-Fi ligado. Jogar 100% offline; só baixar logo/datapack/atualização precisa de net. Única permissão: internet, visível.</span></p>
+      <p style="margin:0"><b>v4.23 — Partida Sem Timer Vazando</b> · 16/dez/2026<br>
+      <span class="mut">Correção do timer da partida: começar partida nova, carregar save ou apagar a carreira desliga o relógio anterior de verdade, sem vazar/duplicar. Save intacto, jogar 100% offline, única permissão: internet, visível.</span></p>
     </div>
 
     <h2>🧭 Rotas do site</h2>
@@ -169,7 +169,7 @@
       document.getElementById('v-nome').textContent=j.nome;
       document.getElementById('v-data').textContent=j.atualizadoEm;
       fonte.textContent='Conferido ao vivo no versao.json agora há pouco. ✔';
-    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.22.'; });
+    }).catch(function(){ fonte.textContent='Não consegui ler o versao.json agora (sem internet?). Os valores acima são os do boletim v4.23.'; });
   });
 
   preparar();
